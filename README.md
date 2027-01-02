@@ -2,6 +2,14 @@
 
 Can a small business afford new equipment if bookings drop right after the purchase? Cashflow Lab compares buying now with waiting a year. It tracks whether the business runs out of cash along the way, even when the year ends with a positive balance.
 
+## Interactive Demo
+
+[Launch Cashflow Lab](https://cashflow-lab.streamlit.app/)
+
+Experiment with starting capital, equipment costs, customer demand, and economic conditions to see how each affects a business's financial outlook.
+
+> **Note:** This application is hosted on Streamlit Community Cloud and may enter sleep mode after periods of inactivity. If prompted, click “Yes, get this app back up!” to launch the simulator.
+
 ## Start in Spyder
 
 Extract the whole ZIP into a fresh folder. Open `START_CASHFLOW_51.py` from that folder and press F5. Follow the **Open this link** message in the console. Look for the **v5.1** badge beside Cashflow Lab. A previously opened tab or a published site can still show an older version.
